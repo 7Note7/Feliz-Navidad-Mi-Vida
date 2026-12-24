@@ -38,7 +38,7 @@
     position: fixed;
     bottom: 5dvh;
     width: auto;
-    height: min(70dvh, 500px);
+    height: min(50dvh, 600px);
     max-width: 48vw;
     z-index: 1;
     filter: drop-shadow(0 0 18px rgba(255,200,100,.25));
