@@ -57,11 +57,11 @@
     }
 
     #ground {
-        height: 13dvh;
+        height: 20dvh;
     }
 
     #title {
-        font-size: clamp(32px, 9vw, 46px);
+        font-size: clamp(23px, 9vw, 46px);
     }
 
     #hint {
