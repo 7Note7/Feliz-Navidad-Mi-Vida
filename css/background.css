@@ -38,8 +38,8 @@
     position: fixed;
     bottom: 5dvh;
     width: auto;
-    height: min(50dvh, 600px);
-    max-width: 48vw;
+    height: min(70dvh, 600px);
+    max-width: 90vw;
     z-index: 1;
     filter: drop-shadow(0 0 18px rgba(255,200,100,.25));
 }
@@ -50,7 +50,7 @@
 
 #tr {
     right: clamp(-50px, 1vw, 20px);
-    height: min(50dvh, 360px);
+    height: min(70dvh, 600px);
 }
 
 .l {
