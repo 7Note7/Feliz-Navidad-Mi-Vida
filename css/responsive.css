@@ -22,7 +22,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-
     #box,
     .ei,
     .sway,
@@ -33,11 +32,12 @@
 /* Tablets */
 @media (max-width: 900px) {
     .tree {
-        height: min(55dvh, 400px);
+        height: min(65dvh, 450px);
+        max-width: 48vw;
     }
 
     #tr {
-        height: min(40dvh, 300px);
+        height: min(48dvh, 350px);
     }
 
     .g {
@@ -48,12 +48,14 @@
 /* Móviles */
 @media (max-width: 600px) {
     .tree {
-        height: min(43dvh, 200px);
-        max-width: 45vw;
+        height: clamp(220px, 52dvh, 350px);
+        max-width: 48vw;
+        width: auto;
+        object-fit: contain;
     }
 
     #tr {
-        height: min(32dvh, 240px);
+        height: clamp(180px, 42dvh, 280px);
     }
 
     #ground {
@@ -82,6 +84,7 @@
 @media (max-height: 500px) and (orientation: landscape) {
     .tree {
         height: 75dvh;
+        max-width: 35vw;
     }
 
     #tr {
