@@ -36,22 +36,21 @@
 
 .tree {
     position: fixed;
-    bottom: 5vh;
-
-    height: min(70vh, 500px);
-
+    bottom: 5dvh;
+    width: auto;
+    height: min(70dvh, 500px);
+    max-width: 48vw;
     z-index: 1;
-
-    filter: drop-shadow(0 0 18px rgba(255, 200, 100, .25));
+    filter: drop-shadow(0 0 18px rgba(255,200,100,.25));
 }
 
 #tl {
-    left: max(-40px, 1vw);
+    left: clamp(-40px, 1vw, 20px);
 }
 
 #tr {
-    right: max(-50px, 1vw);
-    height: min(50vh, 360px);
+    right: clamp(-50px, 1vw, 20px);
+    height: min(50dvh, 360px);
 }
 
 .l {

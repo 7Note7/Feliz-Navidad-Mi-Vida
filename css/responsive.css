@@ -30,4 +30,80 @@
         animation: none;
     }
 
+/* Tablets */
+@media (max-width: 900px) {
+    .tree {
+        height: min(55dvh, 400px);
+    }
+
+    #tr {
+        height: min(40dvh, 300px);
+    }
+
+    .g {
+        bottom: 4dvh;
+    }
+}
+
+/* Móviles */
+@media (max-width: 600px) {
+    .tree {
+        height: min(43dvh, 320px);
+        max-width: 45vw;
+    }
+
+    #tr {
+        height: min(32dvh, 240px);
+    }
+
+    #ground {
+        height: 13dvh;
+    }
+
+    #title {
+        font-size: clamp(32px, 9vw, 46px);
+    }
+
+    #hint {
+        font-size: 19px;
+    }
+
+    .letter {
+        max-height: 65dvh;
+        padding: 25px 22px;
+    }
+
+    .letter p {
+        font-size: 18px;
+    }
+}
+
+/* Móviles en horizontal */
+@media (max-height: 500px) and (orientation: landscape) {
+    .tree {
+        height: 75dvh;
+    }
+
+    #tr {
+        height: 55dvh;
+    }
+
+    #title {
+        top: 5px;
+        font-size: 30px;
+    }
+
+    #hint {
+        bottom: 5px;
+    }
+
+    #stage {
+        top: 58%;
+    }
+
+    .letter {
+        max-height: 75dvh;
+    }
+}
+
 }

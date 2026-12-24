@@ -300,4 +300,20 @@
     height: 70px;
 
     overflow: visible;
+
+.g {
+    position: fixed;
+    bottom: 4dvh;
+
+    width: clamp(22px, 4vw, 54px);
+    height: clamp(25px, 5vw, 62px);
+
+    border-radius: 3px;
+    z-index: 3;
+
+    box-shadow:
+        inset -6px 0 0 rgba(0,0,0,.2),
+        0 4px 8px rgba(0,0,0,.35);
+}
+
 }
