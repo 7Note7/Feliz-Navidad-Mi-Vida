@@ -48,7 +48,7 @@
 /* Móviles */
 @media (max-width: 600px) {
     .tree {
-        height: min(32dvh, 320px);
+        height: min(43dvh, 200px);
         max-width: 45vw;
     }
 
