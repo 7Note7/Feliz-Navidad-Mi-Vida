@@ -53,7 +53,7 @@
     }
 
     #tr {
-        height: min(32dvh, 240px);
+        height: min(32dvh, 600px);
     }
 
     #ground {
