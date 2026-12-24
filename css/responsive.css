@@ -1,0 +1,33 @@
+
+@media (min-width: 900px) {
+
+    .rose {
+        right: -170px;
+        bottom: -40px;
+        height: 350px;
+    }
+
+    .wrap {
+        margin-bottom: 0;
+    }
+
+    .letter {
+        max-height: 74vh;
+    }
+
+    .letter p {
+        font-size: 22px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #box,
+    .ei,
+    .sway,
+    #hint {
+        animation: none;
+    }
+
+}

@@ -1,0 +1,103 @@
+
+#sky i {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+    background: #fff6d0;
+    opacity: .2;
+
+    animation: tw 3s ease-in-out infinite;
+}
+
+#fx {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9;
+}
+
+#ground {
+    position: fixed;
+    left: -10%;
+    width: 120%;
+    bottom: -6vh;
+    height: 16vh;
+
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+
+    background: linear-gradient(#f4f8fb, #c9d8e4);
+
+    box-shadow: 0 -8px 40px rgba(255, 0, 0, 0.18);
+
+    z-index: 2;
+}
+
+.tree {
+    position: fixed;
+    bottom: 5vh;
+
+    height: min(70vh, 500px);
+
+    z-index: 1;
+
+    filter: drop-shadow(0 0 18px rgba(255, 200, 100, .25));
+}
+
+#tl {
+    left: max(-40px, 1vw);
+}
+
+#tr {
+    right: max(-50px, 1vw);
+    height: min(50vh, 360px);
+}
+
+.l {
+    animation: tw 2.4s ease-in-out infinite;
+    filter: drop-shadow(0 0 4px currentColor);
+}
+
+.g {
+    position: fixed;
+    bottom: 4vh;
+    z-index: 3;
+
+    border-radius: 3px;
+
+    box-shadow:
+        inset -6px 0 0 rgba(0, 0, 0, .2),
+        0 4px 8px rgba(0, 0, 0, .35);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent 42%,
+            var(--r) 42% 58%,
+            transparent 58%
+        ),
+        linear-gradient(
+            0deg,
+            transparent 40%,
+            var(--r) 40% 56%,
+            transparent 56%
+        ),
+        var(--c);
+}
+
+.g:after {
+    content: "";
+    position: absolute;
+
+    left: 50%;
+    top: -9px;
+
+    width: 18px;
+    height: 11px;
+
+    margin-left: -9px;
+
+    border: 3px solid var(--r);
+    border-radius: 50%;
+}

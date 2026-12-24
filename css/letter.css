@@ -1,0 +1,126 @@
+
+#final {
+    position: fixed;
+    inset: 0;
+
+    z-index: 8;
+
+    display: grid;
+    place-items: center;
+
+    padding: 16px;
+
+    pointer-events: none;
+
+    transition: background 1.2s;
+}
+
+#final.show {
+    background: rgba(5, 14, 10, .62);
+    pointer-events: auto;
+}
+
+.wrap {
+    position: relative;
+    width: min(90vw, 430px);
+
+    margin-bottom: 70px;
+    opacity: 0;
+}
+
+.show .wrap {
+    animation: pop 1.6s cubic-bezier(.2, .9, .2, 1) forwards;
+}
+
+.letter {
+    max-height: 62vh;
+    overflow: auto;
+
+    padding: 30px 28px 24px;
+
+    color: #4a2c1a;
+
+    border-radius: 3px 9px 4px 10px;
+
+    outline: 1px solid rgba(160, 110, 40, .35);
+    outline-offset: -10px;
+
+    box-shadow:
+        inset 0 0 44px rgba(130, 85, 30, .4),
+        0 24px 60px rgba(0, 0, 0, .6);
+
+    background:
+        radial-gradient(ellipse at 0 0, rgba(150, 100, 40, .3), transparent 45%),
+        radial-gradient(ellipse at 100% 100%, rgba(150, 100, 40, .32), transparent 45%),
+        radial-gradient(ellipse at 100% 0, rgba(150, 100, 40, .15), transparent 35%),
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .35 0 0 0 0 .15 0 0 0 .14 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+        linear-gradient(#fbf1d9, #f1e0b8);
+}
+
+.letter h2 {
+    margin: 0 0 12px;
+
+    font: 400 38px 'Great Vibes', cursive;
+    color: #7a0f23;
+}
+
+.letter p {
+    margin: 0 0 14px;
+
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.letter .sig {
+    margin: 18px 0 0;
+    text-align: center;
+
+    font: 400 31px/1.2 'Great Vibes', cursive;
+    color: #7a0f23;
+}
+
+.letter > * {
+    opacity: 0;
+    transform: translateY(8px);
+}
+
+.show .letter > * {
+    animation: in .9s calc(1.3s + var(--i) * .85s) forwards;
+}
+
+.rose {
+    position: absolute;
+    right: -12px;
+    bottom: -112px;
+
+    height: 176px;
+
+    opacity: 0;
+    overflow: visible;
+    pointer-events: none;
+
+    transition: opacity .6s;
+
+    filter:
+        drop-shadow(0 6px 10px rgba(0, 0, 0, .5))
+        drop-shadow(0 0 12px rgba(220, 40, 60, .35));
+}
+
+.rose.show {
+    opacity: 1;
+}
+
+.stem {
+    stroke-dasharray: 170;
+    stroke-dashoffset: 170;
+}
+
+.leaf,
+.pet {
+    transform: scale(0);
+}
+
+.pet {
+    transform-origin: 50px 60px;
+}
