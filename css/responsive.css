@@ -48,12 +48,12 @@
 /* Móviles */
 @media (max-width: 600px) {
     .tree {
-        height: min(100dvh, 600px);
+        height: min(35dvh, 600px);
         max-width: 45vw;
     }
 
     #tr {
-        height: min(25dvh, 240px);
+        height: min(100dvh, 240px);
     }
 
     #ground {
