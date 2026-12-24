@@ -4,6 +4,7 @@ export const PARA = 'Jenny Mayrín';
 export const DE = 'Diego';
 
 export const MSG = [
+    
     'A lo largo del tiempo he comprendido que existen personas cuya presencia transforma nuestra manera de ver la vida. Personas que, sin proponérselo, convierten los momentos cotidianos en recuerdos extraordinarios. Para mí, tú representas eso.',
 
     'Quiero que sepas que valoro cada instante compartido, cada sonrisa, cada gesto que has tenido conmigo y cada momento único. Son detalles que quizá parezcan pequeños, pero  es algo que ha ido adquiriendo un gran significado en mi corazón.',
